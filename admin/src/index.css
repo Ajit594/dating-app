@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #F8F9FA;
+  --surface: #FFFFFF;
+  --border: #E2E8F0;
+  --coral: #F2483B;
+  --lime: #CCF35A;
+  --cobalt: #2563EB;
+  --ink: #141413;
+  --stone: #6E6A63;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--canvas);
+  color: var(--ink);
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
